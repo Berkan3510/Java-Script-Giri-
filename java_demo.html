@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>My first JavaScript</h2>
+
+<button type="button"
+onclick="document.getElementById('demo').innerHTML = Date()">
+Button</button>
+
+<p id="demo"></p>
+
+<p id="buttonId">JavaScript can hide HTML elements.</p>
+
+<button type="button" onclick="document.getElementById(buttonId).style.display='none'">
+button </button>
+
+
+<h2>JavaScript</h2>
+
+<p id="scriptId"></p>
+
+<!--Function-->
+<h2>Js Function</h2>
+<p id="functionID">Bur Bir paragraftır</p>
+<button type="button" onclick="myFunction()">Dene</button>
+<!--Document write-->
+<button type="button" onclick="document.write(5+6)">Dene beni..</button>
+<button type="button" onclick="myFunction()">Click me!</button>
+
+<!--Let kullanımı-->
+<p id="letID"></p>
+<p id="variableID"></p>
+
+<p id="deneyelim"></p>
+
+<P id="demo1"></P>
+<p id="demo2"></p>
+
+<script>
+    document.getElementById("scriptId").innerHTML = "My First JavaScript";
+    function myFunction(){
+        document.getElementById("functionID").innerHTML = "paragraf değişti.";
+    }
+
+    //window.alert(5+3);
+//alert(5+3)
+
+console.log(8+2);
+
+let x = 5;
+const name = "Ali"; //const sabit değişkenlerde kullanılır o değşkene değer atayamazsın.
+document.getElementById("letID").innerHTML = name + x + "yaşındadır.";
+
+let a = 10;
+let b = 2;
+
+console.log("Toplam: " + (a+b));
+console.log("Fark: "+ (a-b));
+console.log("çarpım " + (a * b));
+console.log("Bölüm " + (a/b));
+
+let isim ="Buket";
+const yas = 25;
+console.log("İsim: " + isim);
+console.log("yaş " + yas);
+
+let z;
+z = 6; //let z = 6;
+document.getElementById("variableID").innerHTML = "Z değeri " + "" + z;
+
+
+
+let e, d, q;  // Statement 1
+e = 5;        // Statement 2
+d = 6;        // Statement 3
+q = e + d;    // Statement 4
+document.getElementById("deneyelim").innerHTML = "The value of q is " + q;
+
+function myFunction() {
+    document.getElementById("demo1").innerHTML = "Hello Dolly!";
+    document.getElementById("demo2").innerHTML = "How are You?"
+}
+</script>
+</body>
+</html>
